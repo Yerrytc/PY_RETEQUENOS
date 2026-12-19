@@ -1,0 +1,30 @@
+# Dependencias y compilados (se regeneran con Compilar web.cmd)
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+
+
+# Registros de compilación y parches
+tools/*.log
+data/*.tmp
+data/users.db.json
+# Datos personales y secretos (RNF-03): cuentas de clientes, constancias de pago y clave de sesiones
+data/customers.db.json
+data/receipts/
+data/secret.key
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Clon anidado de otro repositorio (manuelandredp-gif/PROPUESTA-RETEQUE-OS.git)
+PROPUESTA RETEQUEÑOS/
+
+# Secretos del backend
+.env
+.env.*
+!.env.example
+node_modules/
+supabase/.temp/
+supabase/.branches/
