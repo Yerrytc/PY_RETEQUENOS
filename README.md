@@ -1,5 +1,19 @@
 # Proyecto Retequeños
 
+## Integrantes
+
+- Tarqui Collatupa, Yerry Maycol.
+- Flores Chino, Milton H.
+- Hinojosa Calloapaza, Kevin Elvis.
+- Zeballos Pinto, Gerald Deybi.
+- Cutipa Flores, Arturo Sebastian.
+
+## Información académica
+
+- **Curso:** Programación Web I.
+- **Entrega:** Proyecto Retequeños - Versión 3.
+- **Año:** 2026.
+
 Proyecto académico desarrollado para el curso **Programación Web I**. Retequeños es un sistema multicanal de pedidos y gestión comercial para un restaurante, diseñado para integrar la atención al cliente, la operación de cocina, el seguimiento de pedidos y la automatización de mensajes.
 
 ## Descripción
@@ -45,17 +59,3 @@ npm run build
 ```
 
 En Windows también se incluyen accesos directos `.cmd` para iniciar la web, la aplicación móvil y la suite de pruebas.
-
-## Integrantes
-
-- Tarqui Collatupa, Yerry Maycol.
-- Flores Chino, Milton H.
-- Hinojosa Calloapaza, Kevin Elvis.
-- Zeballos Pinto, Gerald Deybi.
-- Cutipa Flores, Arturo Sebastian.
-
-## Información académica
-
-- **Curso:** Programación Web I.
-- **Entrega:** Proyecto Retequeños - Versión 2.
-- **Año:** 2026.
